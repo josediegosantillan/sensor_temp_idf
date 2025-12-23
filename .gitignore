@@ -1,0 +1,26 @@
+# Binarios y archivos de compilación
+build/
+
+# Configuración local de ESP-IDF
+sdkconfig.old
+sdkconfig.defaults.old
+
+# Archivos de Python y entornos virtuales
+dist/
+*.egg-info/
+.venv/
+python_env/
+__pycache__/
+
+# Archivos de editores (VS Code, CLion, etc.)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Componentes gestionados (si usas el gestor de componentes de ESP)
+managed_components/
